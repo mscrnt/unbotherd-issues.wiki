@@ -1,34 +1,65 @@
-# unbotherd
+# Free vs Pro
 
-unbotherd is an Android app that helps you stay focused by controlling when certain apps — and their notifications — are allowed to interrupt you.
+unbotherd offers a free version with core functionality and a Pro upgrade for users who want more flexibility.
 
-## Who is unbotherd for?
+## Feature comparison
 
-- People who get distracted by social media or messaging apps
-- Anyone who wants dedicated focus time without deleting apps
-- Users who want to batch their notifications instead of being interrupted constantly
-- People looking for a simple, private way to manage digital distractions
+| Feature | Free | Pro |
+|---------|------|-----|
+| Number of groups | 1 | Unlimited |
+| Apps per group | 2 | Unlimited |
+| Schedules per group | 1 | Multiple |
+| App blocking | Yes | Yes |
+| Notification holding | Yes | Yes |
+| Temporary unlock | Yes | Yes |
+| Manual lock/unlock | Yes | Yes |
+| Advertisements | Banner ads | None |
 
-## How it works
+## Free version
 
-unbotherd uses a simple concept: **groups**.
+The free version includes everything you need to try unbotherd:
 
-1. **Create a group** — Give it a name like "Social" or "Work Distractions"
-2. **Add apps to the group** — Choose which apps belong together
-3. **Lock the group** — When locked, those apps cannot be opened and their notifications are held
-4. **Unlock when ready** — Access your apps and receive all held notifications at once
+- Create one group with up to two apps
+- Set one schedule for automatic locking and unlocking
+- Full access to app blocking and notification holding
+- Banner advertisements are displayed
 
-You can lock and unlock groups manually, or set up schedules to automate the process.
+This is a fully functional version, not a limited trial. You can use the free version indefinitely.
 
-## Privacy first
+## Pro version
 
-unbotherd operates entirely on your device. There are no accounts, no cloud sync, and no data collection. When you uninstall the app, everything is removed.
+Pro is a one-time purchase that unlocks additional features:
 
-## Getting started
+- **Unlimited groups** — Create as many groups as you need for different contexts
+- **Unlimited apps per group** — Add any number of apps to each group
+- **Multiple schedules** — Set different schedules for weekdays, evenings, weekends, or any combination
+- **No advertisements** — Enjoy a clean, ad-free experience
 
-- [How App Locking Works](How-App-Locking-Works) — Understand groups, locking, and unlocking
-- [Notification Handling](Notification-Handling) — Learn how notifications are held and released
-- [Scheduling](Scheduling) — Set up automatic lock and unlock times
-- [Permissions Explained](Permissions-Explained) — Why unbotherd needs certain permissions
-- [Free vs Pro](Free-vs-Pro) — Compare features and learn about upgrading
-- [FAQ](FAQ) — Answers to common questions
+## What happens when you upgrade
+
+When you purchase Pro:
+
+- All features are unlocked immediately
+- Your existing group and settings are preserved
+- You can create additional groups right away
+- Advertisements are removed
+
+There is no subscription. You pay once and keep Pro forever.
+
+## Advertisements
+
+The free version displays banner advertisements provided by Google AdMob. These ads:
+
+- Appear in non-intrusive locations
+- Help support continued development of unbotherd
+- Are removed completely when you upgrade to Pro
+
+AdMob may collect advertising identifiers as described in Google's privacy policy. unbotherd itself does not collect any personal data.
+
+## Refunds
+
+Pro purchases are handled through the Google Play Store. If you need a refund, please refer to Google Play's refund policy or contact Google Play support.
+
+---
+
+[Back to Home](Home) | [Previous: Permissions Explained](Permissions-Explained) | [Next: FAQ](FAQ)
