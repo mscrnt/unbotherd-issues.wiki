@@ -1,5 +1,3 @@
-# Free vs Pro
-
 unbotherd offers a free version with core functionality and a Pro upgrade for users who want more flexibility.
 
 ## Feature comparison
